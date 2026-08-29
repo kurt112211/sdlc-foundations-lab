@@ -1,7 +1,9 @@
 STUDENT WORKSHEET: SDLC, AGILE, DEVOPS & GIT FOUNDATIONS
 
 Course Code / Subject: NTC_PC14  Software Engineering
+
 Student Name: Kurt David A. Dela Cruz
+
 Date: 29/8/26  Section: 3.5
 
 GitHub Repository URL: https://github.com/kurt112211/sdlc-foundations-lab.git
